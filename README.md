@@ -31,18 +31,22 @@
 <h2 align="center">:zap: Activity</h2>
 
 <p align="center">
-  <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=33419526" target="_blank" style="display: block" align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=33419526&image_size=auto&color_scheme=dark" width="500" height="auto">
-      <img alt="Dashboard stats of @jaiakash" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=33419526&image_size=auto&color_scheme=light" width="500" height="auto">
-    </picture>
-  </a>
+  <img src="https://raw.githubusercontent.com/jaiakash/jaiakash/main/github-metrics.svg" alt="GitHub metrics for @jaiakash" width="500" />
 </p>
 
 <h2 align="center">Achievements</h2>
 
+<h3>🟪 2027 (Upcoming)</h3>
+<ul>
+  <li>Speaking at <strong><a href="https://www.linkedin.com/feed/update/urn:li:activity:7539005821137911809/">KubeCon + CloudNativeCon Europe 2027</a></strong>, Barcelona: Kubeflow Maintainer Track on distributed training and HPC (Mar 16) and a Contribfest on the Kubeflow MCP Server and Docs Agent (Mar 18).</li>
+</ul>
+
 <h3>🟥 2026</h3>
 <ul>
+  <li>Co-organised <strong><a href="https://luma.com/eauxd9ze">AAIF Hyderabad #2: AAIF x CNCF</a></strong> (250+ attendees) and introduced the Agentic AI Foundation to the community.</li>
+  <li>Attended the <strong><a href="https://www.linkedin.com/posts/akashjaiswal03_gsoc-googlesummerofcode-kubeflow-ugcPost-7526356315669958656-XjCx">GSoC Mentor Summit 2026</a></strong> in Munich as a first-time mentor representing Kubeflow, and gave a lightning talk on the Kubeflow ecosystem and kubeflow-mcp. <a href="https://x.com/a_kashhhhhh_/status/2120603666260635703">X Post</a></li>
+  <li>Spoke on making Kubeflow agent-native with the Kubeflow MCP Server at <strong><a href="https://www.linkedin.com/feed/update/urn:li:activity:7508476657398321152/">Cloud Native Hyderabad</a></strong> and the first <strong><a href="https://luma.com/xbbkapt4">AAIF Hyderabad meetup</a></strong>. <a href="https://www.linkedin.com/posts/akashjaiswal03_kubeflow-mcp-cncf-ugcPost-7516150265948020736-RpTl">LinkedIn Post</a> · <a href="https://x.com/a_kashhhhhh_/status/2111358486802297331">X Post</a></li>
+  <li>Wrote a blog on the MCP release candidate (stateless core, MCP Apps, Tasks, OAuth 2.1), <strong><a href="https://www.linkedin.com/feed/update/urn:li:activity:7485466462787399680/">featured by the Agentic AI Foundation</a></strong>.</li>
   <li>Google Summer of Code 2026 Mentor for the <strong><a href="https://summerofcode.withgoogle.com/programs/2026/projects/B2R4GHab"> Kubeflow MCP project.</a></strong></li>
   <li>Selected as an Ambassador for the <strong><a href="https://aaif.io/ambassadors/#list">Agentic AI Foundation (AAIF)</a></strong>, helping advance open standards for agentic AI architectures.</li>
   <li>Spoke at <strong><a href="https://www.linkedin.com/posts/akashjaiswal03_ossindia-kubeflow-mcp-activity-7473991600734363648-1vj1?utm_source=share&utm_medium=member_desktop&rcm=ACoAACT2QEUBNmtS9VZzx95JA1g7ebYXa-oO4uM">Open Source Summit India 2026</a></strong>, presenting on Kubeflow and Model Context Protocol (MCP) integration.</li>
